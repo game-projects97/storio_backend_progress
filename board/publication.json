@@ -1,6 +1,6 @@
 {
   "runtimeSha256": "a7f3f5d3f453594e8edea1ed00267812d2c57db787fd95464e03729e734587c3",
-  "revision": 252,
-  "stateSha256": "577e38c93c5bf2ee7a7dc81795ce74263391ba4806c2ef77ede1a9c937c8cf13",
+  "revision": 255,
+  "stateSha256": "589559b07295bb4b6f8661b0d5fd3cfe1c0bb4b95efe20d64b68465b7a384e9a",
   "repository": "game-projects97/storio_backend_progress"
 }
